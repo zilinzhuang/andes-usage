@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulSearch": "2026-11-23T14:11:48Z",
+  "lastSuccessfulSearch": "2026-11-28T23:56:39Z",
   "sources": {
     "OpenAlex citations": {
       "outcome": "success",
@@ -23,20 +23,25 @@
     },
     "Semantic Scholar citations": {
       "outcome": "success",
-      "lastSuccess": "2026-11-20T23:06:28Z",
-      "records": 254
+      "lastSuccess": "2026-11-28T23:56:39Z",
+      "records": 259
     },
     "Semantic Scholar title and abstract search": {
       "outcome": "success",
-      "lastSuccess": "2026-11-20T23:06:28Z",
-      "records": 22
+      "lastSuccess": "2026-11-28T23:56:39Z",
+      "records": 23
     },
     "arXiv full-text scan": {
       "outcome": "success",
-      "lastSuccess": "2026-11-20T23:06:28Z",
-      "records": 890
+      "lastSuccess": "2026-11-28T23:56:39Z",
+      "records": 3245
+    },
+    "IEEE Xplore full-text search": {
+      "outcome": "success",
+      "lastSuccess": "2026-11-28T23:56:39Z",
+      "records": 332
     }
   },
-  "lastAttempt": "2026-11-23T14:11:48Z",
+  "lastAttempt": "2026-11-28T23:56:39Z",
   "outcome": "success"
 }
