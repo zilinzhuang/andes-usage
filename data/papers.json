@@ -1,5 +1,5 @@
 {
-  "reviewedThrough": "2026-11-23",
+  "reviewedThrough": "2026-11-28",
   "institutions": [
     {
       "id": "vanderbilt",
@@ -880,9 +880,270 @@
       "country": "United States",
       "lat": 40.4,
       "lon": -105.07
+    },
+    {
+      "id": "tsinghua-sigs",
+      "name": "Tsinghua Shenzhen International Graduate School",
+      "city": "Shenzhen",
+      "country": "China",
+      "lat": 22.59,
+      "lon": 113.97
+    },
+    {
+      "id": "lamar",
+      "name": "Lamar University",
+      "city": "Beaumont",
+      "country": "United States",
+      "lat": 30.04,
+      "lon": -94.07
+    },
+    {
+      "id": "lynchburg",
+      "name": "University of Lynchburg",
+      "city": "Lynchburg",
+      "country": "United States",
+      "lat": 37.4,
+      "lon": -79.18
+    },
+    {
+      "id": "ou",
+      "name": "University of Oklahoma",
+      "city": "Norman",
+      "country": "United States",
+      "lat": 35.21,
+      "lon": -97.44
+    },
+    {
+      "id": "wuppertal",
+      "name": "University of Wuppertal",
+      "city": "Wuppertal",
+      "country": "Germany",
+      "lat": 51.25,
+      "lon": 7.15
+    },
+    {
+      "id": "rptu",
+      "name": "RPTU University Kaiserslautern-Landau",
+      "city": "Kaiserslautern",
+      "country": "Germany",
+      "lat": 49.42,
+      "lon": 7.75
+    },
+    {
+      "id": "fujian-yongfu",
+      "name": "Fujian Yongfu Power Engineering Co., Ltd",
+      "city": "Fuzhou",
+      "country": "China",
+      "lat": 26.08,
+      "lon": 119.3
+    },
+    {
+      "id": "tyut",
+      "name": "Taiyuan University of Technology",
+      "city": "Taiyuan",
+      "country": "China",
+      "lat": 37.87,
+      "lon": 112.55
+    },
+    {
+      "id": "china-mobile-gba",
+      "name": "China Mobile Greater Bay Area Innovation Institute",
+      "city": "Guangzhou",
+      "country": "China",
+      "lat": 23.13,
+      "lon": 113.26
+    },
+    {
+      "id": "sg-shandong",
+      "name": "State Grid Corporation of Shandong Province",
+      "city": "Jinan",
+      "country": "China",
+      "lat": 36.65,
+      "lon": 117.12
+    },
+    {
+      "id": "sg-jinan",
+      "name": "State Grid Jinan Power Supply Company",
+      "city": "Jinan",
+      "country": "China",
+      "lat": 36.65,
+      "lon": 117
+    },
+    {
+      "id": "unsw",
+      "name": "The University of New South Wales",
+      "city": "Sydney",
+      "country": "Australia",
+      "lat": -33.92,
+      "lon": 151.23
+    },
+    {
+      "id": "sjtu",
+      "name": "Shanghai Jiao Tong University",
+      "city": "Shanghai",
+      "country": "China",
+      "lat": 31.03,
+      "lon": 121.44
+    },
+    {
+      "id": "qut",
+      "name": "Queensland University of Technology",
+      "city": "Brisbane",
+      "country": "Australia",
+      "lat": -27.48,
+      "lon": 153.03
+    },
+    {
+      "id": "geirina",
+      "name": "GEIRI North America",
+      "city": "San Jose",
+      "country": "United States",
+      "lat": 37.34,
+      "lon": -121.89
+    },
+    {
+      "id": "njnu",
+      "name": "Nanjing Normal University",
+      "city": "Nanjing",
+      "country": "China",
+      "lat": 32.11,
+      "lon": 118.91
     }
   ],
   "papers": [
+    {
+      "id": "zong-frequency-prediction-pipeline",
+      "title": "A Method for Predicting Power System Frequency Following Major Disturbances Based on Massive Physical Data and Efficient Machine Learning",
+      "date": "2026-11-26",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 IEEE 24th International Conference on Industrial Informatics (INDIN)",
+      "type": "Conference paper",
+      "authors": [
+        "Mingyang Zong",
+        "Jian Xu",
+        "Deping Ke",
+        "Siyang Liao",
+        "Xinxiong Jiang",
+        "Xiaojie Pan"
+      ],
+      "institutions": [
+        "whu",
+        "sg-central-china"
+      ],
+      "usage": "The authors built an automated simulation pipeline that combines PSS/E and ANDES to generate large disturbance datasets for training a frequency-prediction model.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11802578",
+        "locator": "Section II-C, physics simulation-driven data acquisition; Figure 3",
+        "quote": "which seamlessly integrates PSS/E and ANDES to dynamically generate large-scale disturbance datasets"
+      },
+      "url": "https://doi.org/10.1109/INDIN68935.2026.11802578",
+      "doi": "10.1109/INDIN68935.2026.11802578"
+    },
+    {
+      "id": "zhu-vrt-power-capping",
+      "title": "Voltage Ride-Through-Constrained Power Capping for Large-Scale Data Centers",
+      "date": "2026-11-23",
+      "dateBasis": "First arXiv submission",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "authors": [
+        "Jie Zhu",
+        "Ye Tian",
+        "Yinliang Xu"
+      ],
+      "institutions": [
+        "tsinghua-sigs"
+      ],
+      "usage": "The authors ran grid transient simulations of line faults in ANDES and fed the resulting voltage trajectories at the point of interconnection into their data-center dynamic models to test power caps against ride-through limits.",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2611.29906#page=4",
+        "locator": "Section III, Case Study, fault scenario description (PDF page 4)",
+        "quote": "Grid transient simulations are performed using ANDES"
+      },
+      "url": "https://arxiv.org/abs/2611.29906",
+      "arxivId": "2611.29906"
+    },
+    {
+      "id": "ali-vpp-frequency-reserve",
+      "title": "Deliverable Frequency Regulation Reserve for VPPs via Transmission-Distribution Co-Simulation",
+      "date": "2026-11-21",
+      "dateBasis": "First arXiv submission. Submitted to the 2027 IEEE Power & Energy Society General Meeting.",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "authors": [
+        "Ahmad Ali",
+        "Zhuorong Wang",
+        "Youssef Abdelmoneim",
+        "Hantao Cui"
+      ],
+      "institutions": [
+        "ncsu"
+      ],
+      "usage": "The authors simulated the IEEE 14-bus system in ANDES, with governors and automatic generation control, in the first and third passes of a three-pass co-simulation. An OpenDSS feeder model in between determined how much regulation reserve a virtual power plant could deliver.",
+      "evidence": {
+        "url": "https://arxiv.org/pdf/2611.29081#page=2",
+        "locator": "Section III, Sequential Transmission-Distribution Co-simulation, opening paragraph; Figure 1 (PDF page 2)",
+        "quote": "In Pass A, the IEEE 14-bus system is simulated in ANDES"
+      },
+      "url": "https://arxiv.org/abs/2611.29081",
+      "arxivId": "2611.29081"
+    },
+    {
+      "id": "islam-data-center-grid-impacts",
+      "title": "Dynamic Grid Impacts of AI Data Center Loads: Load-Loss Events, Training Power Oscillations, and Battery Energy Storage Mitigation",
+      "date": "2026-11-19",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 3rd International Conference on Electronic Circuits and Signaling Technologies (ICECST)",
+      "type": "Conference paper",
+      "authors": [
+        "Md Ariful Islam",
+        "Sabuj Kumar Shil",
+        "Md Majharul Islam",
+        "Niloy Kanti Dhar",
+        "Md Alhasibe Reyon",
+        "Joyeshree Biswas"
+      ],
+      "institutions": [
+        "lamar",
+        "lynchburg",
+        "ou"
+      ],
+      "usage": "The authors simulated a data center modeled as a constant-power load in ANDES with a 1/60 s integration step, studying load-loss events, training power oscillations and battery storage mitigation.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11781286",
+        "locator": "Section III-A, Simulation Framework",
+        "quote": "Simulations are performed with the open-source ANDES tool"
+      },
+      "url": "https://doi.org/10.1109/ICECST70429.2026.11781286",
+      "doi": "10.1109/ICECST70429.2026.11781286"
+    },
+    {
+      "id": "frerk-inertia-estimation-urban-grids",
+      "title": "Topology-Informed Data-Driven Inertia Estimation for Converter-Dominated Urban Grids",
+      "date": "2026-11-19",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 Power System Dynamic Summit Graz (PoSyDyS)",
+      "type": "Conference paper",
+      "authors": [
+        "Julius Frerk",
+        "Ailen Kreizer",
+        "Markus Zdrallek",
+        "Christian Trossen",
+        "Felix Flatter"
+      ],
+      "institutions": [
+        "wuppertal",
+        "rptu"
+      ],
+      "usage": "The authors implemented a largely converter-controlled test network in ANDES, with grid-forming units on the REGCV1 model, and generated their training dataset by repeated time-domain simulation with randomly drawn virtual inertia and damping.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11779926",
+        "locator": "Section III-A, Case Study; Section III-B, Data Generation and Preparation",
+        "quote": "The training dataset is generated through repeated time-domain simulation of the test network in ANDES."
+      },
+      "url": "https://doi.org/10.1109/PoSyDyS68331.2026.11779926",
+      "doi": "10.1109/PoSyDyS68331.2026.11779926"
+    },
     {
       "id": "kemabonta-agent-rms-emt",
       "title": "AI Agents Executing an RMS and EMT Ride-Through Workflow on a 2,000-Bus Synthetic Texas Grid: A Case Study with Open-Source Tools",
@@ -1541,8 +1802,8 @@
       "usage": "The authors built a language-model controller that turns natural-language disturbance descriptions into executable ANDES cases, and used the resulting IEEE 39-bus simulations to train transient-stability classifiers.",
       "evidence": {
         "url": "https://ieeexplore.ieee.org/document/11693292",
-        "locator": "Abstract, description of the simulation controller",
-        "quote": "translates natural-language disturbance descriptions into executable ANDES cases"
+        "locator": "Section II-A, LLM-Driven Simulation Controller",
+        "quote": "Multi-stage prompts guide the LLM to generate executable ANDES simulation scripts."
       },
       "url": "https://doi.org/10.1109/PESGM58988.2026.11693292",
       "doi": "10.1109/PESGM58988.2026.11693292"
@@ -1667,6 +1928,34 @@
       "doi": "10.3390/en19174002"
     },
     {
+      "id": "wu-cct-temporal-gcn",
+      "title": "Critical Clearing Time Prediction for Power Systems Based on a Temporal Graph Convolutional Neural Network",
+      "date": "2026-08-21",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 IEEE 2nd International Conference on Power and Integrated Energy Systems (ICPIES)",
+      "type": "Conference paper",
+      "authors": [
+        "Chaohui Wu",
+        "Zhewen Niu",
+        "Xiaoqing Han",
+        "Zhiying Feng",
+        "Kaize Feng",
+        "Ziyang Chen"
+      ],
+      "institutions": [
+        "tyut",
+        "china-mobile-gba"
+      ],
+      "usage": "The authors ran time-domain simulations in ANDES on an IEEE 39-bus system with one generator replaced by a wind turbine, producing 3,241 samples to train and test a critical clearing time predictor.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11651054",
+        "locator": "Section IV-A, Description of Experimental Data and Setup",
+        "quote": "This study performs time-domain simulations by calling the ANDES power system analysis software on a Python platform."
+      },
+      "url": "https://doi.org/10.1109/ICPIES69888.2026.11651054",
+      "doi": "10.1109/ICPIES69888.2026.11651054"
+    },
+    {
       "id": "shamseldein-hydrogen-hubs",
       "title": "Grid Integration of Gigawatt-Scale Hydrogen Hubs: A Multi-Timescale Stability Analysis and Connection Requirements for Weak Grid Environments",
       "date": "2026-08-17",
@@ -1739,6 +2028,30 @@
       "doi": "10.1109/ACCESS.2026.3718419"
     },
     {
+      "id": "wang-offshore-wind-overvoltage",
+      "title": "Overvoltage Mechanism of Offshore Wind Farm Based on 66 kV Submarine Cable Transmission System",
+      "date": "2026-07-30",
+      "dateBasis": "Online publication date",
+      "venue": "Frontier Computing: Vol 1 (FC 2025), Lecture Notes in Electrical Engineering",
+      "type": "Conference paper",
+      "authors": [
+        "Riheng Wang",
+        "Yan Huang",
+        "Dongliang Xu"
+      ],
+      "institutions": [
+        "fujian-yongfu"
+      ],
+      "usage": "The authors modeled an offshore wind farm and its 66 kV submarine cable transmission system in LTB ANDES and simulated power-frequency overvoltage under different operating conditions and mitigation measures.",
+      "evidence": {
+        "url": "https://link.springer.com/chapter/10.1007/978-981-95-6055-4_6",
+        "locator": "Abstract, sentence on the modeling software",
+        "quote": "This article uses LTB ANDES software to conduct detailed modeling of offshore wind farms and their transmission systems"
+      },
+      "url": "https://doi.org/10.1007/978-981-95-6055-4_6",
+      "doi": "10.1007/978-981-95-6055-4_6"
+    },
+    {
       "id": "shamseldein-decision-transformer",
       "title": "Generative Autonomous Grid Control: Integrating Decision Transformers With a Two-Stage Safety Stack",
       "date": "2026-07-17",
@@ -1761,6 +2074,36 @@
       "doi": "10.1109/TSG.2026.3714568",
       "metadataUrl": "https://ieeexplore.ieee.org/document/11614044",
       "arxivId": "2607.02379"
+    },
+    {
+      "id": "zhang-dc-connection-voltage-support",
+      "title": "Impact of DC Connection Location Differences on Regional Voltage Support Capability Based on a Dynamic Interactive Framework",
+      "date": "2026-07-10",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 IEEE Eighth International Conference on DC Microgrids (ICDCM)",
+      "type": "Conference paper",
+      "authors": [
+        "Bing Zhang",
+        "Dengchao Shang",
+        "Wenbin Ci",
+        "Xin Li",
+        "Xiao Liu",
+        "Chunming Liu",
+        "Kaiqi Sun"
+      ],
+      "institutions": [
+        "sdu",
+        "sg-shandong",
+        "sg-jinan"
+      ],
+      "usage": "The authors coupled a state-space model of converter-interfaced DC connections with the ANDES time-domain solver, which computes the AC network state at each step, to compare how the connection location affects regional voltage support.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11594559",
+        "locator": "Section II-C, State-Space Modeling of the Inverter Subsystem, calculation steps",
+        "quote": "The TDS solver in ANDES first computes the network state"
+      },
+      "url": "https://doi.org/10.1109/ICDCM67837.2026.11594559",
+      "doi": "10.1109/ICDCM67837.2026.11594559"
     },
     {
       "id": "li-conditional-invertible-frequency",
@@ -1956,6 +2299,33 @@
       "doi": "10.1145/3744255.3798125",
       "arxivId": "2510.03867",
       "metadataUrl": "https://api.crossref.org/works/10.1145/3744255.3798125"
+    },
+    {
+      "id": "wang-federated-frequency-nadir",
+      "title": "Personalized Federated Learning for Frequency Nadir Prediction in Multi-Area Power Systems with Heterogeneous Feature Spaces",
+      "date": "2026-06-19",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "Journal of Modern Power Systems and Clean Energy",
+      "type": "Journal article",
+      "authors": [
+        "Yu Wang",
+        "Lizhen Zeng",
+        "Rudai Yan",
+        "Laijin Luo",
+        "Yan Xu"
+      ],
+      "institutions": [
+        "cqu",
+        "ntu"
+      ],
+      "usage": "The authors modified the IEEE New England 39-bus system for their case study by replacing three synchronous generators with aggregated inverter-based resources, which they modeled in ANDES with WECC second-generation generic renewable models.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11573225",
+        "locator": "Section IV-A, Experimental Setup on Modified IEEE New England 39-Bus System, 1) Simulation Configurations",
+        "quote": "These IBRs are modeled in ANDES software using the Western Electricity Coordinating Council (WECC) second-generation generic renewable models."
+      },
+      "url": "https://doi.org/10.35833/MPCE.2025.000805",
+      "doi": "10.35833/MPCE.2025.000805"
     },
     {
       "id": "basnet-capacity-expansion-frequency",
@@ -2320,6 +2690,34 @@
       "metadataUrl": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/rpg2.70218"
     },
     {
+      "id": "han-unified-td-frequency-support",
+      "title": "Unified Transmission-Distribution Coordination for Secure and Economical Frequency Support From Distributed Energy Resources",
+      "date": "2026-02-27",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "IEEE Transactions on Sustainable Energy",
+      "type": "Journal article",
+      "authors": [
+        "Rushuai Han",
+        "Qinran Hu",
+        "Mengtong Chen",
+        "Yuanshi Zhang",
+        "Tao Qian",
+        "Zaijun Wu"
+      ],
+      "institutions": [
+        "njnu",
+        "seu"
+      ],
+      "usage": "The authors used ANDES as the transmission dynamic simulator in a HELICS co-simulation with OpenDSS distribution feeders and their control centers to test coordinated frequency support from distributed energy resources.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11417411",
+        "locator": "Section II-B, Dual Time-Scale Information Interaction Strategy Under T&D Co-Simulation; Remark 2",
+        "quote": "the Trans. (ANDES simulator), each Dis. (OpenDSS simulator) and its control center are configured as federates within one HELICS federation"
+      },
+      "url": "https://doi.org/10.1109/TSTE.2026.3668374",
+      "doi": "10.1109/TSTE.2026.3668374"
+    },
+    {
       "id": "mahmood-equivalent-inertia-drl",
       "title": "Adaptive Frequency Control for Inverter-Based Resources via Equivalent Inertia-Based Deep Reinforcement Learning",
       "date": "2026-02-26",
@@ -2654,6 +3052,29 @@
       "url": "https://doi.org/10.3390/app152212048"
     },
     {
+      "id": "guan-preventive-tsc-uncertainty",
+      "title": "Data-Driven Multi-Objective Preventive Transient Stability Control Under Uncertainty",
+      "date": "2025-11-11",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2025 IEEE PES 35th Australasian Universities Power Engineering Conference (AUPEC)",
+      "type": "Conference paper",
+      "authors": [
+        "Shaokang Guan",
+        "Rui Zhang"
+      ],
+      "institutions": [
+        "unsw"
+      ],
+      "usage": "The authors modeled a modified New England 39-bus system with three wind turbines in ANDES and ran the time-domain simulations for their preventive transient stability control study in it.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11219487",
+        "locator": "Section IV, Case Study, opening paragraph",
+        "quote": "Time-domain simulations and system modeling are conducted via the Andes platform"
+      },
+      "url": "https://doi.org/10.1109/AUPEC66173.2025.11219487",
+      "doi": "10.1109/AUPEC66173.2025.11219487"
+    },
+    {
       "id": "su-simulators",
       "title": "A Survey of Open-Source Power System Dynamic Simulators with Grid-Forming Inverter for Machine Learning Applications",
       "date": "2025-11-10",
@@ -2921,6 +3342,36 @@
       },
       "url": "https://doi.org/10.1109/IAS62731.2025.11061496",
       "doi": "10.1109/IAS62731.2025.11061496"
+    },
+    {
+      "id": "ye-vsm-transient-drl",
+      "title": "Power System Transient Stability Control with Grid-Connected Virtual Synchronous Machines: A Deep Reinforcement Learning Approach",
+      "date": "2025-07-09",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2025 IEEE Industry Applications Society Annual Meeting (IAS)",
+      "type": "Conference paper",
+      "authors": [
+        "Huili Ye",
+        "Shuli Wen",
+        "Rui Zhang",
+        "Yuchen Zhang",
+        "Maio Zhu",
+        "Pengfeng Lin",
+        "Sheng Jiang"
+      ],
+      "institutions": [
+        "sjtu",
+        "unsw",
+        "qut"
+      ],
+      "usage": "The authors built the power system model for a modified IEEE 14-bus case in ANDES and trained a deep reinforcement learning agent on it to control virtual synchronous machines for transient stability.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11061389",
+        "locator": "Section IV-A, Pre-Training and Convergence Analysis, 1) Parameter Setting",
+        "quote": "The power system model is developed using ANDES, a Python-based dynamic simulation platform functionally equivalent to PSS/E."
+      },
+      "url": "https://doi.org/10.1109/IAS62731.2025.11061389",
+      "doi": "10.1109/IAS62731.2025.11061389"
     },
     {
       "id": "thapa-rl-secondary-frequency",
@@ -3191,6 +3642,32 @@
       "url": "https://doi.org/10.1109/OAJPE.2024.3504835",
       "doi": "10.1109/OAJPE.2024.3504835",
       "metadataUrl": "https://research-hub.nlr.gov/en/publications/multi-timescale-modeling-framework-of-hybrid-power-plants-providi/"
+    },
+    {
+      "id": "basnet-distributed-agc-dpv",
+      "title": "Distributed Automatic Generation Control Considering DPV Using T&D Dynamic Co-Simulation",
+      "date": "2024-11-15",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2024 IEEE 52nd Photovoltaic Specialist Conference (PVSC)",
+      "type": "Conference paper",
+      "authors": [
+        "Prasant Basnet",
+        "Xin Fang",
+        "Wenbo Wang",
+        "Weijia Liu"
+      ],
+      "institutions": [
+        "mississippi-state",
+        "nrel"
+      ],
+      "usage": "The authors used ANDES as the transmission dynamic simulator in a HELICS co-simulation with OpenDSS feeders, on an IEEE 14-bus transmission system, to test distributed automatic generation control with distributed photovoltaics.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/10749312",
+        "locator": "Section II-C, T&D Co-Simulation Platform",
+        "quote": "The T&D co-simulation framework consists of ANDES [18] as a transmission system dynamic simulator"
+      },
+      "url": "https://doi.org/10.1109/PVSC57443.2024.10749312",
+      "doi": "10.1109/PVSC57443.2024.10749312"
     },
     {
       "id": "chen-flexible-loads",
@@ -3511,6 +3988,31 @@
       "doi": "10.1109/TPWRS.2024.3352825"
     },
     {
+      "id": "kini-turbine-power-system-tool",
+      "title": "Turbine-Based Power System Tool",
+      "date": "2023-12-26",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "NAECON 2023 - IEEE National Aerospace and Electronics Conference",
+      "type": "Conference paper",
+      "authors": [
+        "Roshan L. Kini",
+        "Sarmad Hanif",
+        "Warren Wiser",
+        "Alex Vlachokostas"
+      ],
+      "institutions": [
+        "pnnl"
+      ],
+      "usage": "The authors built a tool for studying turbine-based generation on ANDES, integrating turbine-driven generator and load models with its simulation and adding a Dash visualization layer.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/10365910",
+        "locator": "Section I, Introduction, final paragraph; Section II-C, Power System Development Using Andes",
+        "quote": "using open-source, Python-based power system tool called ANDES"
+      },
+      "url": "https://doi.org/10.1109/NAECON58068.2023.10365910",
+      "doi": "10.1109/NAECON58068.2023.10365910"
+    },
+    {
       "id": "qiu-vsg-parameter-tuning",
       "title": "Parameter tuning of new type energy virtual synchronous generator based on physics-informed reinforcement learning",
       "date": "2023-12-20",
@@ -3647,7 +4149,7 @@
       "usage": "The authors used ANDES as the dynamic simulator in a reinforcement-learning environment for tuning virtual synchronous generators under grid contingencies.",
       "evidence": {
         "url": "https://ieeexplore.ieee.org/document/10253193",
-        "locator": "Section III-B, reinforcement-learning environment, and Section IV, Case Studies",
+        "locator": "Section III-A, Modeling and Simulation with ANDES; Section III-B, Implementation of the Environment",
         "quote": "The proposed RL environment utilizes ANDES to simulate the system dynamic"
       },
       "url": "https://doi.org/10.1109/PESGM52003.2023.10253193",
@@ -4099,6 +4601,35 @@
       "url": "https://doi.org/10.1109/TSG.2021.3118292",
       "doi": "10.1109/TSG.2021.3118292",
       "arxivId": "2101.05894"
+    },
+    {
+      "id": "cui-joint-voltage-stability",
+      "title": "Data-Driven Joint Voltage Stability Assessment Considering Load Uncertainty: A Variational Bayes Inference Integrated With Multi-CNNs",
+      "date": "2021-09-13",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "IEEE Transactions on Power Systems",
+      "type": "Journal article",
+      "authors": [
+        "Mingjian Cui",
+        "Fangxing Li",
+        "Hantao Cui",
+        "Siqi Bu",
+        "Di Shi"
+      ],
+      "institutions": [
+        "utk",
+        "okstate",
+        "polyu",
+        "geirina"
+      ],
+      "usage": "The authors used ANDES to model the differential-algebraic equations for the dynamic simulation of the WECC 179-bus system in their voltage stability assessment case study.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/9536417",
+        "locator": "Section V, Case Studies and Results, opening paragraph",
+        "quote": "A Python-based power system simulation software ANDES is used to model DAEs for the dynamic simulation"
+      },
+      "url": "https://doi.org/10.1109/TPWRS.2021.3111151",
+      "doi": "10.1109/TPWRS.2021.3111151"
     },
     {
       "id": "wang-der-communication-delay",
