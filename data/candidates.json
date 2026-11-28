@@ -24,13 +24,77 @@
       "openalexId": null,
       "url": "https://arxiv.org/abs/2611.22056",
       "firstSeen": "2026-11-23",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "Manual arXiv review"
       ],
-      "reviewedOn": "2026-11-23",
-      "reviewNote": "The authors report grid simulations, but the full manuscript does not identify ANDES as their simulator. Shared authorship with a separately verified study does not establish its use here.",
-      "reviewSource": "https://arxiv.org/html/2611.22056v1"
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text of the arXiv version does not name ANDES.",
+      "reviewSource": "https://arxiv.org/pdf/2611.22056"
+    },
+    {
+      "title": "Transient Stability Preventive Control Using Active Learning With Surrogate Model",
+      "date": "2026-11-09",
+      "doi": "10.1109/tpwrs.2026.3751304",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrs.2026.3751304",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11780655"
+    },
+    {
+      "title": "KPG193-ext: A Synthetic Korean Power Grid Test System for Stability Analysis",
+      "date": "2026-11-09",
+      "doi": "10.48550/arxiv.2611.12439",
+      "arxivId": "2611.12439",
+      "openalexId": null,
+      "url": "https://arxiv.org/abs/2611.12439",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "arXiv full-text scan"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The dataset takes dynamic-model parameter values from the ANDES model reference and is distributed in PSS/E format. The paper reports no ANDES calculation.",
+      "reviewSource": "https://arxiv.org/pdf/2611.12439"
+    },
+    {
+      "title": "Encoding Frequency Dynamics into Economic Operation of IBR-Penetrated Power Systems: Quantification, Integration, and Validation",
+      "date": "2026-11-09",
+      "doi": "10.1109/tsg.2026.3752129",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tsg.2026.3752129",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11783485"
+    },
+    {
+      "title": "Inertia Power Extraction from DC Link of IBRs with Inclusion in Unit Commitment",
+      "date": "2026-10-29",
+      "doi": "10.1109/tpwrs.2026.3748709",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrs.2026.3748709",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11763414"
     },
     {
       "title": "Fiedler value-based edge sensitivity analysis in power systems",
@@ -77,6 +141,54 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "Catalyst reactor modeling study. The indexed citation refers to a symbolic solution procedure, with no power-system simulation.",
       "reviewSource": "https://www.semanticscholar.org/paper/fab2c75a9a97a770c643cb73cfa32c90bbdc0edc"
+    },
+    {
+      "title": "Design and Implementation of a Large Language Model-Driven Electromagnetic Transient Simulation System Based on the Model Context Protocol",
+      "date": "2026-10-07",
+      "doi": "10.1109/psgec70194.2026.11719174",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/psgec70194.2026.11719174",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's list of platforms that earlier studies coupled with language models.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11719174"
+    },
+    {
+      "title": "Advancing System of Systems Resilience Through Transient Ecological Network Metrics and Dynamic Performance Analysis",
+      "date": "2026-10-07",
+      "doi": "10.1109/jsyst.2026.3726743",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/jsyst.2026.3726743",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11722543"
+    },
+    {
+      "title": "Nodal Frequency Security-Constrained Optimal Power System Virtual Inertia and Damping Dispatch",
+      "date": "2026-10-06",
+      "doi": "10.1109/tpwrs.2026.3740874",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrs.2026.3740874",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11720865"
     },
     {
       "title": "Knowledge boundary probing and demand-guided intervention for LLM-based power system code generation",
@@ -134,6 +246,38 @@
       "reviewSource": "https://arxiv.org/pdf/2609.36052"
     },
     {
+      "title": "The Internalize-Reference-Delegate (IRD) Framework for AI in Power Systems Education",
+      "date": "2026-09-24",
+      "doi": "10.1109/pesgm58988.2026.11693289",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/pesgm58988.2026.11693289",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The conclusion mentions calling ANDES as a possible future direction. No ANDES calculation is reported.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11693289"
+    },
+    {
+      "title": "Physics-Informed Preventive Transient Stability Control Under Incomplete SCADA Data via Multi-Set Masked Set-Transformers",
+      "date": "2026-09-24",
+      "doi": "10.1109/tii.2026.3725338",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tii.2026.3725338",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11690505"
+    },
+    {
       "title": "Co-Located AI data centers, hydrogen production, and battery storage: a multi-timescale grid-connection assessment",
       "date": "2026-09-01",
       "doi": "10.1016/j.gloei.2026.08.002",
@@ -171,12 +315,13 @@
       "openalexId": "W7215062353",
       "url": "https://doi.org/10.1109/iceece71300.2026.11710052",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
       ],
-      "reviewedOn": "2026-11-20",
-      "reviewNote": "The indexed citation contexts are background mentions of the ANDES framework. The full text was not read."
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The introduction mentions the ANDES framework as prior work on DAE modeling. The study's integrator tests do not use it.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11710052"
     },
     {
       "title": "Frozen-Jacobian Newton-LU Acceleration for Implicit Block BDF Power-System Simulation",
@@ -186,25 +331,13 @@
       "openalexId": "W7215040226",
       "url": "https://doi.org/10.1109/iceece71300.2026.11710036",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
       ],
-      "reviewedOn": "2026-11-20",
-      "reviewNote": "The indexed citation contexts are background mentions of symbolic-numeric formulations. The full text was not read."
-    },
-    {
-      "title": "Overvoltage Mechanism of Offshore Wind Farm Based on 66 kV Submarine Cable Transmission System",
-      "date": "2026-07-30",
-      "doi": "10.1007/978-981-95-6055-4_6",
-      "arxivId": null,
-      "openalexId": "W7171659677",
-      "url": "https://doi.org/10.1007/978-981-95-6055-4_6",
-      "firstSeen": "2026-11-20",
-      "reviewState": "pending",
-      "sources": [
-        "OpenAlex text search"
-      ]
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES. The simulator paper appears only in the reference list.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11710036"
     },
     {
       "title": "Multidisciplinary design, analysis, and optimization (MDO) for co-designed transmission & distribution electric grid planning",
@@ -236,6 +369,22 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "The full text does not name ANDES. The simulator paper appears only in the reference list.",
       "reviewSource": "https://ieeexplore.ieee.org/document/11614866"
+    },
+    {
+      "title": "Directed-weighted graph convolutional network-based power system frequency prediction model",
+      "date": "2026-07-14",
+      "doi": "10.1049/icp.2026.1669",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1049/icp.2026.1669",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11609698"
     },
     {
       "title": "Review on learning-based anomaly detection in power systems",
@@ -312,6 +461,22 @@
       ],
       "reviewedOn": "2026-11-20",
       "reviewNote": "The publisher page was not accessible to automated reading in the November 2026 review. A manual full-text check is still needed."
+    },
+    {
+      "title": "Accurate Frequency Response Modeling in Integrated Transmission and Distribution Co-Simulation via Exponentially Weighted Adaptive Threshold and Quadratic Extrapolation",
+      "date": "2026-06-25",
+      "doi": "10.1109/tpwrs.2026.3707100",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrs.2026.3707100",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's list of transmission simulators used in earlier co-simulation frameworks.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11578230"
     },
     {
       "title": "Power Systems Agent Benchmark: Executable Evaluation of AI Agents in Electric Power Engineering",
@@ -416,12 +581,29 @@
       "openalexId": null,
       "url": "https://doi.org/10.1109/greentech68285.2026.11471553",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "Semantic Scholar citations"
       ],
-      "reviewedOn": "2026-11-20",
-      "reviewNote": "Cites the AMS scheduling paper. The full text was not accessible."
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11471553"
+    },
+    {
+      "title": "Electromagnetic Transient Simulations of Very-Large-Scale Power Grids with IBR-rich Distribution Feeders",
+      "date": "2026-03-20",
+      "doi": "10.17775/cseejpes.2025.09070",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.17775/cseejpes.2025.09070",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's review of an earlier co-simulation study.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11449551"
     },
     {
       "title": "OPEN COG Grid: Open Extendable Coherent Models-Datasets for Cognitive Power Grids (Performance Year 2 Technical Report)",
@@ -431,10 +613,13 @@
       "openalexId": "W7214902973",
       "url": "https://doi.org/10.2172/17019144",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Technical report. Chapter 4 documents the Texas 2000-bus ANDES dataset, which the atlas already lists through the peer-reviewed paper by Peng, Aravena and Sun.",
+      "reviewSource": "https://www.osti.gov/servlets/purl/17019144"
     },
     {
       "title": "Distributed optimization and control for autonomous distributed energy resource power dispatch and frequency regulation considering communication failures",
@@ -463,7 +648,9 @@
       "reviewState": "pending",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "SSRN showed a bot check in the November 2026 reviews, so the manuscript was not read. A manual full-text check is still needed."
     },
     {
       "title": "Learning and Co-Optimization of Fusion Outage Trajectories With Thermal and Battery Storag",
@@ -476,7 +663,9 @@
       "reviewState": "pending",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "SSRN showed a bot check in the November 2026 reviews, so the manuscript was not read. A manual full-text check is still needed."
     },
     {
       "title": "Hybrid Symbolic-Numerical Modeling and Parametric Stability Analysis of DC–AC Power Systems",
@@ -552,7 +741,10 @@
       "reviewState": "pending",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Master's thesis, Universitat Politècnica de Catalunya, January 2026. The abstract states that the small-signal results were validated through comparison with ANDES. The catalog lists papers, so the maintainer decides whether theses belong.",
+      "reviewSource": "https://upcommons.upc.edu/entities/publication/ff850e3b-418a-467d-be0a-d2761b34e1d8"
     },
     {
       "title": "Calculation and Evaluation of Complex Inertia for Nodes in Low-Inertia Power Systems",
@@ -565,7 +757,9 @@
       "reviewState": "pending",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "SSRN showed a bot check in the November 2026 reviews, so the manuscript was not read. A manual full-text check is still needed."
     },
     {
       "title": "Adversarial Self‐Improvement for Resilient Smart Grid Dispatch Control Under Extreme N‐2 Contingencies",
@@ -609,7 +803,9 @@
       "reviewState": "pending",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "SSRN showed a bot check in the November 2026 reviews, so the manuscript was not read. A manual full-text check is still needed."
     },
     {
       "title": "Quantum-Accelerated Deep Reinforcement Learning for Frequency Regulation Enhancement",
@@ -659,6 +855,22 @@
       "reviewSource": "https://www.mdpi.com/1996-1073/18/23/6289"
     },
     {
+      "title": "Estimating system inertia in sparsely measured dynamic power systems using graph neural networks",
+      "date": "2025-11-11",
+      "doi": "10.1049/icp.2025.1529",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1049/icp.2025.1529",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11237655"
+    },
+    {
       "title": "Co-Simulation of PSS/E, OpenDSS, and PSCAD for Power Systems Stability Analysis With Inverter-Based Resources",
       "date": "2025-10-26",
       "doi": "10.1109/naps66256.2025.11272399",
@@ -673,6 +885,22 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "The indexed citation contexts name ANDES as prior work and as a simulator to integrate in future work. The study couples PSS/E, OpenDSS and PSCAD.",
       "reviewSource": "https://www.semanticscholar.org/paper/7ad20c7de9598b0f80ef0560202d9e19a1f5787d"
+    },
+    {
+      "title": "Virtual Power Plants for Frequency Regulation: A Learning-Based Method With Safety Guarantee",
+      "date": "2025-10-07",
+      "doi": "10.1109/tsg.2025.3618896",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tsg.2025.3618896",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Section V-C refers to ANDES simulations in an earlier cited study. The paper's own tests report no ANDES run.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11195783"
     },
     {
       "title": "CommonPower: A Framework for Safe Data-Driven Smart Grid Control",
@@ -691,6 +919,22 @@
       "reviewSource": "https://arxiv.org/pdf/2406.03231#page=1"
     },
     {
+      "title": "Operating Wind Turbine as Synchronous Generator: Modeling and Power-Hardware-in-the-Loop Demonstration",
+      "date": "2025-09-17",
+      "doi": "10.1109/tste.2025.3611313",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tste.2025.3611313",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The only match is the Andes mountain range.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11168275"
+    },
+    {
       "title": "A vector-based flexible-complexity tool for simulation and small-signal analysis of hybrid AC/DC power systems",
       "date": "2025-07-31",
       "doi": "10.1016/j.segan.2025.101817",
@@ -706,6 +950,22 @@
       "reviewNote": "The publisher page was not accessible to automated reading in the November 2026 review. A manual full-text check is still needed."
     },
     {
+      "title": "Advancing Multi-language Open-Source Digital Simulators for Covering the Power Industry Needs",
+      "date": "2025-07-15",
+      "doi": "10.1109/pepqa66960.2025.11073378",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/pepqa66960.2025.11073378",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The only match is the name Universidad de los Andes.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11073378"
+    },
+    {
       "title": "Pathway Toward an Open Source Ecosystem in Power Systems: A blueprint for collaborative innovation and software sustainability",
       "date": "2025-06-01",
       "doi": "10.1109/mele.2025.3558711",
@@ -713,10 +973,13 @@
       "openalexId": "W4411019112",
       "url": "https://doi.org/10.1109/mele.2025.3558711",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Magazine article on open-source software. ANDES is listed among dynamic simulation projects. No study with it is reported.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11023239"
     },
     {
       "title": "MatPSST: a Dynamic Modeling Platform for Power System with Large-Scale Wind and Photovoltaic Power Stations",
@@ -726,10 +989,13 @@
       "openalexId": "W4410865392",
       "url": "https://doi.org/10.1007/978-981-96-3781-2_3",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The introduction compares ANDES with other packages. The chapter's case studies test MatPSST and report no ANDES run.",
+      "reviewSource": "https://link.springer.com/chapter/10.1007/978-981-96-3781-2_3"
     },
     {
       "title": "Distributed Attention-Enabled Multi-Agent Reinforcement Learning Based Frequency Regulation of Power Systems",
@@ -739,13 +1005,13 @@
       "openalexId": null,
       "url": "https://doi.org/10.1109/tpwrs.2024.3469132",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "Semantic Scholar citations"
       ],
-      "reviewedOn": "2026-11-23",
-      "reviewNote": "The HKU deposit verifies tests on 39- and 140-bus systems. The available text does not name the simulator.",
-      "reviewSource": "https://hub.hku.hk/handle/10722/362817"
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES. Andes_gym is cited only for a reward design choice.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10696981"
     },
     {
       "title": "Steady-state power system analysis revisited for hybrid AC–DC grids",
@@ -761,6 +1027,22 @@
       ],
       "reviewedOn": "2026-11-20",
       "reviewNote": "The publisher page was not accessible to automated reading in the November 2026 review. A manual full-text check is still needed."
+    },
+    {
+      "title": "Critical inertia assessment for renewable power system with deep learning method",
+      "date": "2025-03-13",
+      "doi": "10.1049/icp.2025.0755",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1049/icp.2025.0755",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10936133"
     },
     {
       "title": "A Review of Safe Reinforcement Learning Methods for Modern Power Systems",
@@ -786,10 +1068,13 @@
       "openalexId": "W4407100487",
       "url": "https://doi.org/10.1007/978-3-031-80581-3_15",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The chapter's simulations were run in MATLAB with PSTess. ANDES appears only in the reference list.",
+      "reviewSource": "https://link.springer.com/chapter/10.1007/978-3-031-80581-3_15"
     },
     {
       "title": "Rapid system prototype‐based physical simulation platforms for power systems with high penetration of inverter‐based resources",
@@ -815,10 +1100,13 @@
       "openalexId": "W4410737593",
       "url": "https://doi.org/10.1109/oajpe.2025.3573958",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Survey article. The full text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/11015807"
     },
     {
       "title": "Design and evaluation of multidimensional CNN simulation framework against synchrophasor data spoofing attacks and correction for cyber‐resiliency in power system",
@@ -844,10 +1132,29 @@
       "openalexId": "W4406016453",
       "url": "https://doi.org/10.2172/2484228",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Technical report. ANDES appears only in a table of open-source simulators.",
+      "reviewSource": "https://www.osti.gov/servlets/purl/2484228"
+    },
+    {
+      "title": "Real- Time Challenges of Co-Simulation Framework for Integrated Grid Operations System",
+      "date": "2024-09-18",
+      "doi": "10.1109/pedg61800.2024.10667387",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/pedg61800.2024.10667387",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's summary of previous research.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10667387"
     },
     {
       "title": "An Integrated and Iterative Multiscale Modeling Framework for Robust Capacity Expansion Planning",
@@ -897,22 +1204,6 @@
       "reviewSource": "https://www.semanticscholar.org/paper/bf7aaaceb7c34419284377d55ab757a85abca907"
     },
     {
-      "title": "Distributed Automatic Generation Control Considering DPV Using T&D Dynamic Co-Simulation",
-      "date": "2024-06-09",
-      "doi": "10.1109/pvsc57443.2024.10749312",
-      "arxivId": null,
-      "openalexId": "W4404411471",
-      "url": "https://doi.org/10.1109/pvsc57443.2024.10749312",
-      "firstSeen": "2026-11-20",
-      "reviewState": "pending",
-      "sources": [
-        "OpenAlex citations"
-      ],
-      "reviewedOn": "2026-11-23",
-      "reviewNote": "Fang's post about the specific paper confirms reuse of the team's DOE-funded T&D platform. It does not name ANDES. The official NREL record and its linked author publication page do not supply the methods or code. Keep pending.",
-      "reviewSource": "https://research-hub.nlr.gov/en/publications/distributed-automatic-generation-control-considering-dpv-using-ta/"
-    },
-    {
       "title": "Model-based Design Tool for Cyber-physical Power Systems using SystemC-AMS",
       "date": "2024-05-13",
       "doi": "10.1109/destion62938.2024.00016",
@@ -929,6 +1220,22 @@
       "reviewSource": "https://www.semanticscholar.org/paper/5ac59c386e5d4250e96ec61fbc40985376fc8649"
     },
     {
+      "title": "Securing Energy Equity With Multilayer Market Clearing",
+      "date": "2024-03-18",
+      "doi": "10.1109/tempr.2024.3377210",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tempr.2024.3377210",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10472685"
+    },
+    {
       "title": "Bad Data Repair for New Energy Stations in Power System Based on Multi-Model Parallel Integration Approach",
       "date": "2024-02-23",
       "doi": "10.3390/electronics13050870",
@@ -943,6 +1250,22 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "The article text does not name ANDES. The simulator paper appears only in the reference list.",
       "reviewSource": "https://www.mdpi.com/2079-9292/13/5/870"
+    },
+    {
+      "title": "Real-Time Monitoring and Control of Inverter-based Resources with an Integrated T&D System",
+      "date": "2024-01-09",
+      "doi": "10.1109/egrid58358.2023.10380901",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/egrid58358.2023.10380901",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's summary of previous research.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10380901"
     },
     {
       "title": "HELICS: A Co-Simulation Framework for Scalable Multi-Domain Modeling and Analysis",
@@ -977,6 +1300,38 @@
       "reviewSource": "https://ieeexplore.ieee.org/document/10436083"
     },
     {
+      "title": "Navigating the Landscape of Deep Reinforcement Learning for Power System Stability Control: A Review",
+      "date": "2023-11-27",
+      "doi": "10.1109/access.2023.3337118",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/access.2023.3337118",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Review article. The body text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10329337"
+    },
+    {
+      "title": "Computationally Efficient Dynamic Simulation of Integrated Transmission and Distribution Systems",
+      "date": "2023-10-18",
+      "doi": "10.1109/tpwrs.2023.3325773",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrs.2023.3325773",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's review of an earlier co-simulation framework.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10287579"
+    },
+    {
       "title": "A Python-Based Study of Resonant Processes in Electric Circuits",
       "date": "2023-09-20",
       "doi": "10.1109/infotech58664.2023.10266872",
@@ -984,10 +1339,29 @@
       "openalexId": "W4387381646",
       "url": "https://doi.org/10.1109/infotech58664.2023.10266872",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
-      ]
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10266872"
+    },
+    {
+      "title": "Overview of Interface Algorithms, Interface Signals, Communication and Delay in Real-Time Co-Simulation of Distributed Power Systems",
+      "date": "2023-09-19",
+      "doi": "10.1109/access.2023.3317250",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/access.2023.3317250",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Review article. ANDES is named as an example of a simulator federated through HELICS.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10255744"
     },
     {
       "title": "Cyber-Impact Analysis for ISO Revenue Adequacy Considering FDIA in Real-Time Market Operations",
@@ -997,25 +1371,45 @@
       "openalexId": null,
       "url": "https://doi.org/10.1109/tpwrs.2022.3215128",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "Semantic Scholar citations"
       ],
-      "reviewedOn": "2026-11-20",
-      "reviewNote": "An indexed excerpt says a case was run on the CURENT Large-scale Testbed. It does not name ANDES, and the full text was not accessible."
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Section V uses the CURENT Large-scale Testbed only to sketch the system topology. The simulations were run in MATLAB.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/9921409"
     },
     {
-      "title": "Turbine-Based Power System Tool",
-      "date": "2023-08-28",
-      "doi": "10.1109/naecon58068.2023.10365910",
+      "title": "Highly-Scalable Transmission and Distribution Dynamic Co-Simulation With 10,000+ Grid-Following and Grid-Forming Inverters",
+      "date": "2023-08-07",
+      "doi": "10.1109/tpwrd.2023.3302303",
       "arxivId": null,
-      "openalexId": "W4390224682",
-      "url": "https://doi.org/10.1109/naecon58068.2023.10365910",
-      "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/tpwrd.2023.3302303",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
       "sources": [
-        "OpenAlex citations"
-      ]
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's review of an earlier co-simulation platform by other authors.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10210125"
+    },
+    {
+      "title": "An Integrated Transmission and Distribution Grid Model for the Cybersecurity Analysis of an EV Ecosystem",
+      "date": "2023-07-06",
+      "doi": "10.1109/icsmartgrid58556.2023.10170857",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/icsmartgrid58556.2023.10170857",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "ANDES is named only in the introduction's description of an earlier co-simulation framework.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/10170857"
     },
     {
       "title": "Particle trajectory simulation using python and spreadsheet as an online learning alternative",
@@ -1127,6 +1521,22 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "The 14-bus inertia and damping parameters were taken from the ANDES library. The simulations use the authors' own solver.",
       "reviewSource": "https://arxiv.org/pdf/2108.13405"
+    },
+    {
+      "title": "Modeling and simulation of synchronous condenser based on digital twin",
+      "date": "2022-10-14",
+      "doi": "10.1049/icp.2022.1648",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1049/icp.2022.1648",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/9985985"
     },
     {
       "title": "Cyber-Physical Dynamic System (CPDS) Modeling for Frequency Regulation and AGC Services of Distributed Energy Resources",
@@ -1246,13 +1656,13 @@
       "openalexId": "W4226529625",
       "url": "https://doi.org/10.1109/ispec53008.2021.9735614",
       "firstSeen": "2026-11-20",
-      "reviewState": "pending",
+      "reviewState": "excluded",
       "sources": [
         "OpenAlex citations"
       ],
-      "reviewedOn": "2026-11-23",
-      "reviewNote": "The conference metadata was found, but a body passage or companion code linking this paper’s runs to ANDES could not be verified.",
-      "reviewSource": "https://doi.org/10.1109/ispec53008.2021.9735614"
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The full text does not name ANDES.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/9735614"
     },
     {
       "title": "2021 Index IEEE Transactions on Power Systems Vol. 36",
@@ -1317,6 +1727,22 @@
       "reviewSource": "https://arxiv.org/pdf/2101.02937"
     },
     {
+      "title": "Transient Simulations With a Large Penetration of Converter-Interfaced Generation: Scientific Computing Challenges And Opportunities",
+      "date": "2021-06-04",
+      "doi": "10.1109/mele.2021.3070939",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/mele.2021.3070939",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Magazine article. ANDES is named as an available simulation tool. No study with it is reported.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/9447264"
+    },
+    {
       "title": "NTP Security by Delay-based Detection in Intelligent Defense Systems",
       "date": "2021-03-31",
       "doi": "10.54554/jtec.2021.13.01.002",
@@ -1379,6 +1805,38 @@
       "reviewedOn": "2026-11-20",
       "reviewNote": "The article names ANDES as one of three simulators integrated with the testbed (section on simulators, test systems and scenarios). No specific calculation in the article is attributed to ANDES.",
       "reviewSource": "https://ieeexplore.ieee.org/document/9007798"
+    },
+    {
+      "title": "CXSparse-Based Differential Algebraic Equation Framework for Power System Simulation",
+      "date": "2019-01-03",
+      "doi": "10.1109/naps.2018.8600601",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1109/naps.2018.8600601",
+      "firstSeen": "2026-11-28",
+      "reviewState": "excluded",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "The introduction names Andes as the Python framework whose operations the C code mimics. The benchmarks time the C sparse-matrix routines and the profiling figure is for PSAT. No ANDES run is reported.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/8600601"
+    },
+    {
+      "title": "An Integrated Testbed for Power System Monitoring, Modeling, Control and Actuation",
+      "date": "2018-11-11",
+      "doi": "10.1049/cp.2018.1735",
+      "arxivId": null,
+      "openalexId": null,
+      "url": "https://doi.org/10.1049/cp.2018.1735",
+      "firstSeen": "2026-11-28",
+      "reviewState": "pending",
+      "sources": [
+        "IEEE Xplore full-text search"
+      ],
+      "reviewedOn": "2026-11-28",
+      "reviewNote": "Found by the IEEE Xplore full-text search for ANDES. Xplore offers this paper as a PDF only and the PDF was not read in the November 2026 review. A manual full-text check is still needed.",
+      "reviewSource": "https://ieeexplore.ieee.org/document/9038041"
     },
     {
       "title": "Cyber-Physical Testbed for Power System Wide-Area Measurement-Based Control Using Open-Source Software",
