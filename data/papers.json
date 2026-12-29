@@ -1,5 +1,5 @@
 {
-  "reviewedThrough": "2026-11-28",
+  "reviewedThrough": "2026-12-28",
   "institutions": [
     {
       "id": "vanderbilt",
@@ -1008,9 +1008,409 @@
       "country": "China",
       "lat": 32.11,
       "lon": 118.91
+    },
+    {
+      "id": "kwangwoon",
+      "name": "Kwangwoon University",
+      "city": "Seoul",
+      "country": "South Korea",
+      "lat": 37.62,
+      "lon": 127.06
+    },
+    {
+      "id": "ualberta",
+      "name": "University of Alberta",
+      "city": "Edmonton",
+      "country": "Canada",
+      "lat": 53.52,
+      "lon": -113.53
+    },
+    {
+      "id": "kfupm",
+      "name": "King Fahd University of Petroleum & Minerals",
+      "city": "Dhahran",
+      "country": "Saudi Arabia",
+      "lat": 26.31,
+      "lon": 50.15
+    },
+    {
+      "id": "arkansas-state",
+      "name": "Arkansas State University",
+      "city": "Jonesboro",
+      "country": "United States",
+      "lat": 35.84,
+      "lon": -90.68
+    },
+    {
+      "id": "usk-aceh",
+      "name": "Universitas Syiah Kuala",
+      "city": "Banda Aceh",
+      "country": "Indonesia",
+      "lat": 5.57,
+      "lon": 95.37
+    },
+    {
+      "id": "universitas-pertamina",
+      "name": "Universitas Pertamina",
+      "city": "Jakarta",
+      "country": "Indonesia",
+      "lat": -6.24,
+      "lon": 106.78
+    },
+    {
+      "id": "unhas",
+      "name": "Universitas Hasanuddin",
+      "city": "Gowa",
+      "country": "Indonesia",
+      "lat": -5.23,
+      "lon": 119.5
+    },
+    {
+      "id": "unm-makassar",
+      "name": "Universitas Negeri Makassar",
+      "city": "Makassar",
+      "country": "Indonesia",
+      "lat": -5.18,
+      "lon": 119.43
+    },
+    {
+      "id": "hust-hanoi",
+      "name": "Hanoi University of Science and Technology",
+      "city": "Hanoi",
+      "country": "Vietnam",
+      "lat": 21.01,
+      "lon": 105.84
+    },
+    {
+      "id": "kyiv-polytechnic",
+      "name": "National Technical University of Ukraine “Igor Sikorsky Kyiv Polytechnic Institute”",
+      "city": "Kyiv",
+      "country": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.46
+    },
+    {
+      "id": "anulum",
+      "name": "Anulum Institute",
+      "city": "Marbach SG",
+      "country": "Switzerland",
+      "lat": 47.39,
+      "lon": 9.57
+    },
+    {
+      "id": "ubc",
+      "name": "The University of British Columbia",
+      "city": "Vancouver",
+      "country": "Canada",
+      "lat": 49.26,
+      "lon": -123.25
+    },
+    {
+      "id": "yunnan-ept-ri",
+      "name": "Yunnan Electric Power Test and Research Institute (Group) Company Ltd.",
+      "city": "Kunming",
+      "country": "China",
+      "lat": 24.99,
+      "lon": 102.77
+    },
+    {
+      "id": "erau-daytona",
+      "name": "Embry-Riddle Aeronautical University",
+      "city": "Daytona Beach",
+      "country": "United States",
+      "lat": 29.19,
+      "lon": -81.05
     }
   ],
   "papers": [
+    {
+      "id": "liu-cross-condition-hnsde",
+      "title": "Coordinated Cross-Condition Dynamic Modeling of Power Systems via Hierarchical Neural Structured Differential Equations",
+      "date": "2026-12-23",
+      "dateBasis": "First arXiv submission",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "authors": [
+        "Weicheng Liu",
+        "Mengkai Hu",
+        "Di Liu",
+        "Zhanhe Li",
+        "Chao Lu"
+      ],
+      "institutions": [
+        "tsinghua",
+        "polyu"
+      ],
+      "usage": "The authors used ANDES to generate reference trajectories under changes in generation, load and fault conditions. They used these trajectories to train and test neural device models on a nine-bus prototype and the 83-bus Guangdong system.",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.39238v1#S5",
+        "locator": "Section V, Case Studies, paragraph following Table I and Figure 4",
+        "quote": "Reference trajectories are generated via detailed physical simulations in ANDES [30]"
+      },
+      "url": "https://arxiv.org/abs/2612.39238",
+      "arxivId": "2612.39238"
+    },
+    {
+      "id": "liu-cross-scenario-hnsde",
+      "title": "Cross-Scenario Power System Trajectory Prediction With Hierarchical Neural Structured Differential Equations",
+      "date": "2026-12-23",
+      "dateBasis": "First arXiv submission",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "authors": [
+        "Weicheng Liu",
+        "Di Liu",
+        "Zhanhe Li",
+        "Mengkai Hu",
+        "Chao Lu"
+      ],
+      "institutions": [
+        "tsinghua",
+        "polyu"
+      ],
+      "usage": "The authors compared neural trajectory predictions with ANDES time-domain simulations on a modified nine-bus system and the 83-bus Guangdong grid. They also timed sequential ANDES runs against batched predictions for 1,024 contingencies.",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.38551v1#S5",
+        "locator": "Section 5, Case Studies, opening paragraph and Table 2",
+        "quote": "ANDES time-domain simulations [32] provide the reference trajectories."
+      },
+      "url": "https://arxiv.org/abs/2612.38551",
+      "arxivId": "2612.38551"
+    },
+    {
+      "id": "lee-hydrogen-microgrids",
+      "title": "Operationally-secure scheduling of renewable-hydrogen microgrids: Physical-economic trade-off efficiency in islanding resilience",
+      "date": "2026-12-19",
+      "dateBasis": "Publication date indexed by OpenAlex. The journal issue is dated March 2027.",
+      "venue": "Applied Energy",
+      "type": "Journal article",
+      "authors": [
+        "Hojun Lee",
+        "JiWoong Choi",
+        "Fangxing Li",
+        "Minhan Yoon"
+      ],
+      "institutions": [
+        "kwangwoon",
+        "utk"
+      ],
+      "usage": "The authors simulated islanding in ANDES on a modified IEEE 13-node feeder to check the predicted frequency nadir and initial rate of change of frequency for renewable-hydrogen microgrid schedules.",
+      "evidence": {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0306261926021732",
+        "locator": "Section 3.2, Frequency-model validation, and Appendix C",
+        "quote": "Validation uses electromechanical time-domain simulation in ANDES [45] on the modified IEEE 13-node feeder"
+      },
+      "url": "https://doi.org/10.1016/j.apenergy.2026.129517",
+      "doi": "10.1016/j.apenergy.2026.129517",
+      "metadataUrl": "https://openalex.org/W7253058046"
+    },
+    {
+      "id": "arshad-periodic-training-loads",
+      "title": "Impact of Measurement-Calibrated Periodic Large Language Model Training Loads on System Frequency and Inter-Area Oscillations",
+      "date": "2026-12-14",
+      "dateBasis": "First arXiv submission",
+      "venue": "arXiv",
+      "type": "Preprint",
+      "authors": [
+        "Muhammad Haseeb Arshad",
+        "Mohammed A. Abido",
+        "Qing Zhao"
+      ],
+      "institutions": [
+        "ualberta",
+        "kfupm"
+      ],
+      "usage": "The authors added a time-varying load based on measured language model training demand to the IEEE 39-bus and WECC 179-bus networks in ANDES. They studied its effects on system frequency and inter-area oscillations.",
+      "evidence": {
+        "url": "https://arxiv.org/html/2612.23294v1#S6",
+        "locator": "Section VI, Multi-Machine Network Studies, opening paragraph and subsections A–B",
+        "quote": "Both are simulated in ANDES [39] with all exciters and power system stabilizers in service."
+      },
+      "url": "https://arxiv.org/abs/2612.23294",
+      "arxivId": "2612.23294"
+    },
+    {
+      "id": "griesbach-constrained-sac",
+      "title": "An Action-Constrained Soft Actor-Critic Approach for Secondary Frequency Control Integrating IBRs",
+      "date": "2026-12-08",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 IEEE Electrical Power and Energy Conference (EPEC)",
+      "type": "Conference paper",
+      "authors": [
+        "Talisha Griesbach",
+        "R. Bhushan Gopaluni",
+        "Yu Christine Chen"
+      ],
+      "institutions": [
+        "ubc"
+      ],
+      "usage": "The authors wrapped ANDES in a Gymnasium environment to compare a reinforcement learning controller with conventional secondary frequency control. They added grid-forming inverters at buses 4 and 7 of the IEEE 14-bus system.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11816850",
+        "locator": "Section IV, Numerical Case Studies, opening paragraph and Section IV-A, Simulation Setup",
+        "quote": "All simulations are performed in ANDES [10]"
+      },
+      "url": "https://doi.org/10.1109/EPEC70149.2026.11816850",
+      "doi": "10.1109/EPEC70149.2026.11816850"
+    },
+    {
+      "id": "hasan-ordinal-memory",
+      "title": "Ordinal Memory for Synchrophasor Reconstruction and Generator Coherency Monitoring Under Explicit Measurement Constraints",
+      "date": "2026-12-04",
+      "dateBasis": "Publication date on the journal website",
+      "venue": "Smart Grids",
+      "type": "Journal article",
+      "authors": [
+        "Md Mahmudul Hasan",
+        "Daniel O. Aluko",
+        "Laxmi Sahasra Mattepally"
+      ],
+      "institutions": [
+        "arkansas-state"
+      ],
+      "usage": "The authors used ANDES to simulate rotor speeds for 12 Kundur and 24 IEEE 39-bus fault cases. They tested how missing measurements and signal reconstruction affect generator coherency monitoring.",
+      "evidence": {
+        "url": "https://www.mdpi.com/3043-2723/1/1/3",
+        "locator": "Section 3.8, Data Sources and Partitions, Table 4 and the following case description",
+        "quote": "Nonlinear generator trajectories were produced with the open-source simulator ANDES [43]."
+      },
+      "url": "https://doi.org/10.3390/smartgrids1010003",
+      "doi": "10.3390/smartgrids1010003",
+      "metadataUrl": "https://www.preprints.org/manuscript/202611.0112"
+    },
+    {
+      "id": "lu-data-centers",
+      "title": "Dynamic Load Model for Data Centers with Pattern-Consistent Calibration",
+      "date": "2026-12-03",
+      "venue": "IEEE Transactions on Power Systems",
+      "type": "Journal article",
+      "authors": [
+        "Siyu Lu",
+        "Chenhan Xiao",
+        "Yang Weng"
+      ],
+      "institutions": [
+        "asu"
+      ],
+      "usage": "The authors integrated calibrated data center load models into ANDES 1.9.3 and simulated disconnection and recovery on the IEEE 39-bus, NPCC 140-bus and WECC 179-bus systems.",
+      "evidence": {
+        "url": "https://arxiv.org/html/2602.07859v2#S4.SS1",
+        "locator": "Author manuscript, version 2, Section IV-A, Experiment Setup, implementation details",
+        "quote": "Simulations are conducted using Python 3.12 and ANDES v1.9.3"
+      },
+      "url": "https://doi.org/10.1109/TPWRS.2026.3759919",
+      "dateBasis": "IEEE Xplore date of publication (Early Access)",
+      "arxivId": "2602.07859",
+      "doi": "10.1109/TPWRS.2026.3759919",
+      "metadataUrl": "https://ieeexplore.ieee.org/document/11825537"
+    },
+    {
+      "id": "matsila-rocof",
+      "title": "Assessment of Rate of Change of Frequency in Inverter-Dominated Power Systems",
+      "date": "2026-12-02",
+      "dateBasis": "Publication date on the journal website",
+      "venue": "Energies",
+      "type": "Journal article",
+      "authors": [
+        "Hulisani T. Matsila",
+        "Pitshou Ntambu Bokoro"
+      ],
+      "institutions": [
+        "uj"
+      ],
+      "usage": "The authors ran 96 generator-trip simulations in ANDES 1.9.3 on the IEEE 39-bus system. They assessed how inverter controls, measurement location and the estimation window affect the measured rate of change of frequency.",
+      "evidence": {
+        "url": "https://www.mdpi.com/1996-1073/19/23/5860",
+        "locator": "Section 3.1, Test System and Simulation Platform, first two paragraphs",
+        "quote": "The study was conducted using the IEEE-39 bus test system implemented in the Python-based ANDES 1.9.3 platform"
+      },
+      "url": "https://doi.org/10.3390/en19235860",
+      "doi": "10.3390/en19235860"
+    },
+    {
+      "id": "shahbaz-causal-graph-learning",
+      "title": "Causal–Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems",
+      "date": "2026-12-01",
+      "dateBasis": "Date added to IEEE Xplore",
+      "venue": "2026 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)",
+      "type": "Conference paper",
+      "authors": [
+        "Ibrahim Shahbaz",
+        "Omar Al-Refai",
+        "Isaac Lagoy",
+        "Ahmad Al-Khateeb",
+        "Sathvik Sankaranarayanan",
+        "Eman Hammad"
+      ],
+      "institutions": [
+        "tamu"
+      ],
+      "usage": "The authors used ANDES to generate transient trajectories for training and testing a dynamic graph model. They simulated ten GENROU machines on the IEEE 39-bus network under varying load and disturbance conditions.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11801330",
+        "locator": "Section III, Experimental Setup, opening paragraph",
+        "quote": "using the ANDES Python package with full GENROU round-rotor synchronous generator dynamics"
+      },
+      "url": "https://doi.org/10.1109/SmartGridComm69338.2026.11801330",
+      "arxivId": "2607.05729",
+      "doi": "10.1109/SmartGridComm69338.2026.11801330"
+    },
+    {
+      "id": "song-pv-reactive-control",
+      "title": "Integrated Risk-Oriented Coordinated Reactive Power Control for High-Penetration Photovoltaic Distribution Networks",
+      "date": "2026-12-01",
+      "dateBasis": "IEEE Xplore date of publication",
+      "venue": "IEEE Access",
+      "type": "Journal article",
+      "authors": [
+        "Xiaolong Song",
+        "Yangyang Wu",
+        "Runzhi Mu",
+        "Ying Yang",
+        "Haoli Zhang"
+      ],
+      "institutions": [
+        "yunnan-ept-ri"
+      ],
+      "usage": "The authors used the WECC REGC_A and REEC_A models in ANDES 1.10.1 to simulate inverter and feeder dynamics. They tested responses to reactive power commands and load steps on 33-bus and 141-bus feeders.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11820635",
+        "locator": "Section IV-I, Converter-Level Dynamic Response and Static Load Margin, opening paragraph and subsection 1, Dynamic Response",
+        "quote": "The dynamic model uses the public WECC REGC_A/REEC_A blocks implemented in ANDES 1.10.1 [34]."
+      },
+      "url": "https://doi.org/10.1109/ACCESS.2026.3759075",
+      "doi": "10.1109/ACCESS.2026.3759075"
+    },
+    {
+      "id": "syukriyadin-pss-avr",
+      "title": "Random-Forest Surrogate Screening of Particle Swarm Optimization for Constrained PSS-AVR Tuning: Keeping Generator Terminal Voltage Within a Safe Margin",
+      "date": "2026-11-30",
+      "dateBasis": "Publication date on the first page of the article",
+      "venue": "Journal of Emerging Supply Chain, Clean Energy, and Process Engineering",
+      "type": "Journal article",
+      "authors": [
+        "S Syukriyadin",
+        "M Abdillah",
+        "I C Gunadin",
+        "A Alfisyahrin",
+        "R S Lubis",
+        "F Firdaus"
+      ],
+      "institutions": [
+        "usk-aceh",
+        "universitas-pertamina",
+        "unhas",
+        "unm-makassar"
+      ],
+      "usage": "The authors simulated a bus-8 fault on the Kundur two-area system in ANDES 2.0 for 120 sampled controller settings. They trained two random forests to predict damping cost and peak terminal voltage during PSS and AVR tuning.",
+      "evidence": {
+        "url": "https://jescee.universitaspertamina.ac.id/index.php/jescee/article/download/189/74/716#page=4",
+        "locator": "Sections 2.1 and 2.3, test system and training simulations (PDF pages 3–4)",
+        "quote": "Each vector is simulated in ANDES for the bus-8 tuning fault."
+      },
+      "url": "https://doi.org/10.57102/jescee.v5i3.189",
+      "doi": "10.57102/jescee.v5i3.189"
+    },
     {
       "id": "zong-frequency-prediction-pipeline",
       "title": "A Method for Predicting Power System Frequency Following Major Disturbances Based on Massive Physical Data and Efficient Machine Learning",
@@ -1186,6 +1586,30 @@
       "url": "https://doi.org/10.20944/preprints202611.1646.v1",
       "doi": "10.20944/preprints202611.1646.v1",
       "dateBasis": "First public posting on Preprints.org"
+    },
+    {
+      "id": "nguyen-duc-frequency-screening",
+      "title": "Frequency-Constrained Unit Commitment Using Offline Frequency-Response Screening",
+      "date": "2026-11-16",
+      "dateBasis": "Online date printed on the first page of the in-press manuscript",
+      "venue": "Journal of Science and Technology – Smart Systems and Devices",
+      "type": "Journal article",
+      "authors": [
+        "Huy Nguyen Duc",
+        "Cuong Hoang Anh",
+        "Anh Phung Van",
+        "Alexander Vo"
+      ],
+      "institutions": [
+        "hust-hanoi"
+      ],
+      "usage": "The authors simulated the loss of generator G2 in ANDES for hourly schedules on the IEEE 39-bus system. They compared the simulated frequency nadir and rate of change of frequency with the offline screening results.",
+      "evidence": {
+        "url": "https://jst.vn/index.php/ssad/article/view/1600/1700",
+        "locator": "Sections 4.1–4.2, IEEE 39-bus results, especially Figure 9",
+        "quote": "Fig. 9. ANDES simulation results for the loss of G2"
+      },
+      "url": "https://jst.vn/index.php/ssad/article/view/1600"
     },
     {
       "id": "albustami-reactive-reserves",
@@ -1679,6 +2103,29 @@
       "doi": "10.1088/2631-8695/aead4d"
     },
     {
+      "id": "gracia-otalvaro-network-resilience",
+      "title": "Advancing System of Systems Resilience Through Transient Ecological Network Metrics and Dynamic Performance Analysis",
+      "date": "2026-10-07",
+      "dateBasis": "IEEE Xplore date of publication",
+      "venue": "IEEE Systems Journal",
+      "type": "Journal article",
+      "authors": [
+        "Rogelio Gracia Otálvaro",
+        "Bryan C. Watson"
+      ],
+      "institutions": [
+        "erau-daytona"
+      ],
+      "usage": "The authors ran 15-second ANDES simulations on the IEEE 14-bus and 39-bus systems with a disturbance at 2 seconds. They compared network structure metrics with frequency nadir, time to nadir and maximum rate of change of frequency.",
+      "evidence": {
+        "url": "https://ieeexplore.ieee.org/document/11722543",
+        "locator": "Section III-A, Test Systems and Disturbances, and Section III-D, TDS and Analysis",
+        "quote": "For TDS, the ANDES open-source tool [51] is used over a 0 to 15 s window"
+      },
+      "url": "https://doi.org/10.1109/JSYST.2026.3726743",
+      "doi": "10.1109/JSYST.2026.3726743"
+    },
+    {
       "id": "aygul-forensic-xai",
       "title": "Vulnerability of data-driven transient stability prediction to cyber-physical attacks: A forensic XAI approach",
       "date": "2026-10",
@@ -1906,6 +2353,29 @@
       "arxivId": "2609.03030"
     },
     {
+      "id": "brazhnyk-bidirectional-frequency",
+      "title": "Enhancing Grid Resilience via Bidirectional Adaptive Control of Distributed Energy Resources Under Composite High-Impact Contingencies",
+      "date": "2026-09-02",
+      "dateBasis": "Online publication date recorded by Wiley in Crossref",
+      "venue": "IET Generation, Transmission & Distribution",
+      "type": "Journal article",
+      "authors": [
+        "Ihor Brazhnyk",
+        "Yuliya Vyshnevska"
+      ],
+      "institutions": [
+        "kyiv-polytechnic"
+      ],
+      "usage": "The authors ran time-domain simulations in ANDES 1.10 on a modified IEEE 39-bus network to evaluate bidirectional frequency support from distributed resources during islanding and loss of generation.",
+      "evidence": {
+        "url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1049/gtd2.70431#page=3",
+        "locator": "Section 2.1, Modelling Framework and Simulation Environment (PDF page 3)",
+        "quote": "Time-domain simulations were executed using ANDES 1.10"
+      },
+      "url": "https://doi.org/10.1049/gtd2.70431",
+      "doi": "10.1049/gtd2.70431"
+    },
+    {
       "id": "matsila-inertia",
       "title": "Constraint-Aware Framework for Inertia–Security Boundary Extraction in Grid-Forming Inverter-Dominated Power Systems",
       "date": "2026-08-26",
@@ -1926,6 +2396,28 @@
       },
       "url": "https://doi.org/10.3390/en19174002",
       "doi": "10.3390/en19174002"
+    },
+    {
+      "id": "sotek-modal-growth",
+      "title": "A domain-specific modal-growth detector clears a matched false-alarm bar on power-grid instability, and an eigenvalue regime map shows when its form transfers",
+      "date": "2026-08-26",
+      "dateBasis": "Publication date of the version deposited on Zenodo",
+      "venue": "Zenodo",
+      "type": "Preprint",
+      "authors": [
+        "Miroslav Šotek"
+      ],
+      "institutions": [
+        "anulum"
+      ],
+      "usage": "The author used ANDES small-signal analysis to calculate the dominant electromechanical mode’s growth rate at different operating points on the IEEE 39-bus and Kundur systems. These eigenvalues served as a reference for estimates from ringdown signals.",
+      "evidence": {
+        "url": "https://zenodo.org/records/22113116/files/02_grid_modal_growth_regime_map.pdf#page=5",
+        "locator": "Section 6.1, Real systems: ANDES small-signal analysis (PDF page 5)",
+        "quote": "we sweep the operating point, take the dominant electromechanical mode’s growth rate σ from small-signal eigenvalue analysis"
+      },
+      "url": "https://doi.org/10.5281/zenodo.22113116",
+      "doi": "10.5281/zenodo.22113116"
     },
     {
       "id": "wu-cct-temporal-gcn",
@@ -2186,33 +2678,6 @@
       },
       "url": "https://arxiv.org/abs/2607.05843",
       "arxivId": "2607.05843"
-    },
-    {
-      "id": "shahbaz-causal-graph-learning",
-      "title": "Causal–Structural Dynamic Graph Learning for Online Transient Stability Trajectory Prediction in Power Systems",
-      "date": "2026-07-07",
-      "dateBasis": "First arXiv submission. Accepted at IEEE SmartGridComm 2026.",
-      "venue": "arXiv",
-      "type": "Preprint",
-      "authors": [
-        "Ibrahim Shahbaz",
-        "Omar Al-Refai",
-        "Isaac Lagoy",
-        "Ahmad Al-Khateeb",
-        "Sathvik Sankaranarayanan",
-        "Eman Hammad"
-      ],
-      "institutions": [
-        "tamu"
-      ],
-      "usage": "The authors generated their dataset by simulating the IEEE 39-bus system in ANDES with full round-rotor generator dynamics, under load variation and other scenarios.",
-      "evidence": {
-        "url": "https://arxiv.org/pdf/2607.05729#page=4",
-        "locator": "Section III-A, Dataset and Pre-processing (PDF page 4)",
-        "quote": "using the ANDES Python package with full GENROU round-rotor synchronous generator dynamics"
-      },
-      "url": "https://arxiv.org/abs/2607.05729",
-      "arxivId": "2607.05729"
     },
     {
       "id": "mayani-kiso",
@@ -2600,14 +3065,16 @@
       "institutions": [
         "kit"
       ],
-      "usage": "The authors generated frequency trajectories for an IEEE test system and the WECC 179-bus system with ANDES by applying 0.1-second short-circuit faults, then trained Koopman-based predictors on them.",
+      "usage": "The authors applied 0.1-second short circuits in ANDES to generate 11 frequency trajectories for the IEEE 14-bus system and 99 for the WECC 179-bus system. They used these trajectories to train and test Koopman-based frequency predictors.",
       "evidence": {
-        "url": "https://ieeexplore.ieee.org/document/11457224",
-        "locator": "Section III, Experiments",
+        "url": "https://arxiv.org/html/2603.14442v2#S3",
+        "locator": "Author manuscript, version 2, Section III, Experiments, first two paragraphs",
         "quote": "Dynamic trajectories are generated using the ANDES Python package"
       },
       "url": "https://doi.org/10.1109/OSMSES69376.2026.11457224",
-      "doi": "10.1109/OSMSES69376.2026.11457224"
+      "doi": "10.1109/OSMSES69376.2026.11457224",
+      "arxivId": "2603.14442",
+      "metadataUrl": "https://ieeexplore.ieee.org/document/11457224"
     },
     {
       "id": "basnet-inertia-estimation-dispatch",
@@ -2688,6 +3155,33 @@
       "url": "https://doi.org/10.1049/rpg2.70218",
       "doi": "10.1049/rpg2.70218",
       "metadataUrl": "https://ietresearch.onlinelibrary.wiley.com/doi/10.1049/rpg2.70218"
+    },
+    {
+      "id": "basnet-distributed-der-dispatch",
+      "title": "Distributed optimization and control for autonomous distributed energy resource power dispatch and frequency regulation considering communication failures",
+      "date": "2026-02-28",
+      "dateBasis": "Publication date indexed by OpenAlex. The journal issue is dated June 2026.",
+      "venue": "Sustainable Energy, Grids and Networks",
+      "type": "Journal article",
+      "authors": [
+        "Prasant Basnet",
+        "Xin Fang",
+        "Wenbo Wang",
+        "Weijia Liu"
+      ],
+      "institutions": [
+        "uofsc",
+        "nrel"
+      ],
+      "usage": "The University of South Carolina and National Laboratory of the Rockies team used ANDES for transmission power flow and dynamics in a HELICS co-simulation. They evaluated distributed dispatch and secondary frequency regulation during communication failures.",
+      "evidence": {
+        "url": "https://github.com/XinFang88/Distributed_opt/blob/f8b3430451c804c2966c7f5b31fc1a25a3f518e0/Transmission/TransmissionSim.py#L273-L338",
+        "locator": "Paper-linked code, Transmission/TransmissionSim.py, lines 275, 327, 338 and 835 (load, power flow, initialization and time stepping)",
+        "quote": "ss = andes.load(ieee14, setup=False, no_output=True)"
+      },
+      "url": "https://doi.org/10.1016/j.segan.2026.102170",
+      "doi": "10.1016/j.segan.2026.102170",
+      "metadataUrl": "https://openalex.org/W7132829914"
     },
     {
       "id": "han-unified-td-frequency-support",
@@ -2797,30 +3291,6 @@
       "url": "https://doi.org/10.1016/j.epsr.2026.112831",
       "doi": "10.1016/j.epsr.2026.112831",
       "dateBasis": "OpenAlex publication date; Crossref DOI registered the same day, publisher issue June 2026"
-    },
-    {
-      "id": "lu-data-centers",
-      "title": "Dynamic Load Model for Data Centers with Pattern-Consistent Calibration",
-      "date": "2026-02-08",
-      "venue": "arXiv",
-      "type": "Preprint",
-      "authors": [
-        "Siyu Lu",
-        "Chenhan Xiao",
-        "Yang Weng"
-      ],
-      "institutions": [
-        "asu"
-      ],
-      "usage": "The authors integrated calibrated data center loads into ANDES and tested protection and recovery behavior on IEEE 39-bus, NPCC 140-bus, and WECC 179-bus networks.",
-      "evidence": {
-        "url": "https://arxiv.org/html/2602.07859v2#S4.SS1",
-        "locator": "Version 2, Section IV-A, Experiment Setup; ANDES implementation paragraphs",
-        "quote": "Simulations are conducted using Python 3.12 and ANDES v1.9.3"
-      },
-      "url": "https://arxiv.org/abs/2602.07859",
-      "dateBasis": "First arXiv submission",
-      "arxivId": "2602.07859"
     },
     {
       "id": "tang-complex-frequency-synchronization",
@@ -3236,6 +3706,33 @@
       "arxivId": "2502.06186",
       "metadataUrl": "https://ieeexplore.ieee.org/document/11180213",
       "dateBasis": "Date added to IEEE Xplore."
+    },
+    {
+      "id": "zater-multilabel-security",
+      "title": "Leveraging Multi-Task Learning for multi-label power system security assessment",
+      "date": "2025-09-12",
+      "dateBasis": "Publication date indexed by OpenAlex. The journal issue is dated November 2025.",
+      "venue": "International Journal of Electrical Power & Energy Systems",
+      "type": "Journal article",
+      "authors": [
+        "Muhy Eddin Za’ter",
+        "Amir Sajadi",
+        "Bri-Mathias Hodge"
+      ],
+      "institutions": [
+        "cu-boulder",
+        "nrel"
+      ],
+      "usage": "The authors simulated faults on the IEEE 68-bus system in ANDES and used its transient and small-signal analyses to label operating conditions for a multi-label security assessment model.",
+      "evidence": {
+        "url": "https://arxiv.org/html/2505.06207v1#S3.SS1",
+        "locator": "Section III-A, Database Construction, fault simulations and label generation",
+        "quote": "time-domain simulations (TDS) were performed using the ANDES simulator."
+      },
+      "url": "https://doi.org/10.1016/j.ijepes.2025.111067",
+      "doi": "10.1016/j.ijepes.2025.111067",
+      "arxivId": "2505.06207",
+      "metadataUrl": "https://openalex.org/W4414142254"
     },
     {
       "id": "gao-vsg-transient-control",
@@ -3922,12 +4419,14 @@
       ],
       "usage": "The authors simulated a four-generator, two-area system in ANDES and wrapped it in a Gym environment to train a reinforcement-learning agent that attacks frequency and voltage control.",
       "evidence": {
-        "url": "https://ieeexplore.ieee.org/document/10460062",
-        "locator": "Section IV, Case Studies, opening paragraph",
+        "url": "https://arxiv.org/pdf/2309.05814#page=4",
+        "locator": "Author manuscript, Section IV, Case Studies, opening paragraph (PDF page 4)",
         "quote": "We use Andes [19] to simulate the power system dynamics"
       },
       "url": "https://doi.org/10.1109/ICMLA58977.2023.00058",
-      "doi": "10.1109/ICMLA58977.2023.00058"
+      "doi": "10.1109/ICMLA58977.2023.00058",
+      "arxivId": "2309.05814",
+      "metadataUrl": "https://ieeexplore.ieee.org/document/10460062"
     },
     {
       "id": "wang-ev-charging-sfr",

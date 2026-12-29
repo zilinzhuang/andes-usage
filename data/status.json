@@ -1,5 +1,5 @@
 {
-  "lastSuccessfulSearch": "2026-11-28T23:56:39Z",
+  "lastSuccessfulSearch": "2026-12-29T01:59:05Z",
   "sources": {
     "OpenAlex citations": {
       "outcome": "success",
@@ -42,6 +42,6 @@
       "records": 332
     }
   },
-  "lastAttempt": "2026-11-28T23:56:39Z",
+  "lastAttempt": "2026-12-29T01:59:05Z",
   "outcome": "success"
 }
